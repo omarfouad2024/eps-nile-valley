@@ -1,0 +1,15 @@
+{
+  "environment": "simulated",
+  "hospital": "Nile Valley Medical",
+  "date": "2025-02-18",
+  "ambulances": [
+    { "id": "AMB-04", "driver": "Mina Ibrahim", "status": "En route", "location": "Maadi, Cairo", "lastUpdated": "10:46 AM", "locationSource": "simulated" },
+    { "id": "AMB-02", "driver": "Hassan Farouk", "status": "Assigned", "location": "New Cairo, Cairo", "lastUpdated": "10:43 AM", "locationSource": "simulated" },
+    { "id": "AMB-07", "driver": null, "status": "Available", "location": "Nasr City, Cairo", "lastUpdated": "10:47 AM", "locationSource": "simulated" }
+  ],
+  "requests": [
+    { "id": "EPS-2408", "pickup": "Maadi, Cairo", "destination": "Dar Al Fouad Hospital", "priority": "Critical", "status": "En route", "ambulanceId": "AMB-04", "createdAt": "10:42 AM" },
+    { "id": "EPS-2407", "pickup": "New Cairo, Cairo", "destination": "Cairo Medical Center", "priority": "High", "status": "Assigned", "ambulanceId": "AMB-02", "createdAt": "10:38 AM" },
+    { "id": "EPS-2406", "pickup": "Dokki, Giza", "destination": "Nile Badrawi Hospital", "priority": "Standard", "status": "Awaiting unit", "ambulanceId": null, "createdAt": "10:31 AM" }
+  ]
+}
