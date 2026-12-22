@@ -1,5 +1,5 @@
-import EpsApp from '@/components/eps/eps-app'
+import { redirect } from 'next/navigation'
 
 export default function Home() {
-  return <EpsApp />
+  redirect('/login')
 }
