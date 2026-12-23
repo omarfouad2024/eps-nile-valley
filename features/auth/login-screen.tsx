@@ -17,17 +17,12 @@ export function Login({ onEnter, role, setRole }: { onEnter: () => void; role: R
       setError('Enter a valid email and a password of at least 6 characters.')
       return
     }
-    if (role === null) {
-      setError('Select a role in Demo workspace to continue.')
-      return
-    }
-    setError('')
-    onEnter()
+    setError('Sign in is not available yet. Use the Demo workspace below to continue.')
   }
   return (
     <main className="login-screen min-h-screen bg-background">
       <section className="login-visual relative hidden min-h-screen flex-col justify-between overflow-hidden bg-primary p-12 text-primary-foreground lg:flex">
-        <div className="relative z-10"><Brand /></div>
+        <div className="relative z-10"><Brand inverted /></div>
         <div className="login-art" aria-hidden="true">
           <div className="art-grid" />
           <div className="art-route route-one" /><div className="art-route route-two" />

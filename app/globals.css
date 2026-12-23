@@ -60,7 +60,7 @@
   --secondary: #eaf0f5;
   --secondary-foreground: #173b63;
   --muted: #edf1f5;
-  --muted-foreground: #758394;
+  --muted-foreground: #5c6b7c;
   --accent: #e8f1f5;
   --accent-foreground: #173b63;
   --destructive: #ba4d4d;
@@ -95,8 +95,6 @@
 .login-screen form .eps-primary-button, .eps-primary-button.w-full { width: 100%; }
 .eps-primary-button:hover { background: #214d77; }
 .eps-primary-button:active { transform: translateY(1px); }
-.eps-secondary-button { display: flex; min-height: 40px; width: 100%; align-items: center; justify-content: center; gap: 8px; border-radius: 8px; background: var(--accent); color: var(--primary); font-size: 12px; font-weight: 600; transition: background .15s; }
-.eps-secondary-button:hover { background: #dceaf0; }
 .input-action { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); color: var(--primary); font-size: 11px; font-weight: 600; }
 .login-visual { min-width: 48%; }
 .login-art { position: absolute; top: 19%; right: -4%; width: 74%; height: 48%; min-height: 320px; max-height: 470px; opacity: .92; }

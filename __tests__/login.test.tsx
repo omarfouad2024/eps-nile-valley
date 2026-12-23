@@ -95,7 +95,7 @@ describe('login role selection and demo button', () => {
     await user.type(screen.getByLabelText('Password'), 'secret12')
     await user.click(screen.getByRole('button', { name: /^sign in$/i }))
 
-    expect(screen.getByRole('alert').textContent).toBe('Select a role in Demo workspace to continue.')
+    expect(screen.getByRole('alert').textContent).toBe('Sign in is not available yet. Use the Demo workspace below to continue.')
     expect(onEnter).not.toHaveBeenCalled()
   })
 
